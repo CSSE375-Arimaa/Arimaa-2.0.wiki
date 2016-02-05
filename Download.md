@@ -1,1 +1,1 @@
-###Download(https://github.com/CSSE375-Arimaa/Arimaa-2.0/raw/master/Arimaa-2.0.zip)
+###[Download](https://github.com/CSSE375-Arimaa/Arimaa-2.0/raw/master/Arimaa-2.0.zip)
